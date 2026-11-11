@@ -97,7 +97,7 @@ Volume 369, Part B, 2026, 118027, ISSN 0378-7788.
 
 - Polly, Benjamin J. (2018). "Zero Energy Districts". United States. IMPACT Conference, St. Paul, Minnesota. [Presentation](https://www.osti.gov/servlets/purl/1436854).
 
-- Polly, B., Kutscher, C., Macumber, D., & Schott, M. 2016. [From Zero Energy Buildings to Zero Energy Districts](https://www.researchgate.net/publication/307955877_From_Zero_Energy_Buildings_to_Zero_Energy_Districts). (2016) ACEEE Summer Study on Energy Efficiency in Buildings, August, 1–16.
+- Ben Polly, Chuck Kutscher, Dan Macumber, Marjorie Schott, Shanti Pless, Bill Livingood, and Otto Van Geet. 2016. [From Zero Energy Buildings to Zero Energy Districts](https://www.researchgate.net/publication/307955877_From_Zero_Energy_Buildings_to_Zero_Energy_Districts). (2016) ACEEE Summer Study on Energy Efficiency in Buildings, August, 1–16.
 
 - Macumber, D., Gruchalla, K., Brunhart-lupo, N., Gleason, M., Robertson, J., Polly, B., Fleming, K., & Schott, M. (2016). [City Scale Modelling with OpenStudio](../doc_files/city_scale_modeling_paper.pdf). ASHRAE and IBPSA-USA SimBuild 2016 Building Performance Modeling Conference, September, 133–140.
 
