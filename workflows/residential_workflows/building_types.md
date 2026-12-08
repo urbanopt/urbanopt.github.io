@@ -17,6 +17,7 @@ Currently, the following residential building types are supported:
 - [Low-Rise Multifamily](#low-rise-multifamily)[^1]
 
 Only the [Baseline Scenario](../../resources/scenarios/baseline.md) and [High Efficiency Scenario](../../resources/scenarios/highefficiency.md) are supported at this time; any additional mappers will need to be updated manually.
+The High Efficiency Scenario's residential upgrades are being updated for the option-based arguments of the current OpenStudio-HPXML version.
 
 Note that the modeling capabilities for these building types are currently in Beta mode.
 This means that testing and development is still in progress, and user feedback is welcome.
@@ -66,8 +67,11 @@ An example "Single-Family Detached" building feature snippet is shown below.
       "system_type": "Residential - furnace and central air conditioner",
       "heating_system_fuel_type": "natural gas",
       "onsite_parking_fraction": 1,
+      "geometry_unit_orientation": 180,
+      "geometry_unit_aspect_ratio": 2,
       "template": "Residential IECC 2015 - Customizable Template Sep 2020"
     }
+  }
   ```
 
 ### Single-Family Attached
@@ -95,8 +99,8 @@ You can see outside boundary conditions of "Outdoors" on one facade, and "Adiaba
 Note that the footprint of the modeled unit is always rectangular even though the GeoJSON footprint may not be.
 See [Assumptions](other_details#assumptions) for more information.
 
-For each unit of the building, an HPXML and OSM model is constructed.
-These OSM models are merged into a single OSM model, as shown below.
+A single HPXML file is constructed with one building element for each unit of the building.
+This HPXML file is translated into a single OSM model, as shown below.
 
 ![single_family_attached](../../doc_files/single-family-attached-2.jpg)
 
@@ -104,6 +108,8 @@ An example "Single-Family Attached" building feature snippet is shown below.
 
   ```json
   {
+    "type": "Feature",
+    "properties": {
       "id": "17",
       "name": "Residential 4",
       "type": "Building",
@@ -120,6 +126,7 @@ An example "Single-Family Attached" building feature snippet is shown below.
       "number_of_residential_units": 4,
       "template": "Residential IECC 2015 - Customizable Template Sep 2020"
     }
+  }
   ```
 
 ### Low-Rise Multifamily
@@ -130,7 +137,7 @@ Consider the highlighted "Low-Rise Multifamily" building footprint with the foll
 * slab foundation
 * flat roof
 * 8 living units
-* double exterior corridor
+* no corridor (unit entrances are from the exterior)
 
 ![multifamily](../../doc_files/multifamily-footprint.jpg)
 
@@ -149,8 +156,8 @@ You can see outside boundary conditions of "Outdoors" on the roof and one facade
 Note that the footprint of the modeled unit is always rectangular even though the GeoJSON footprint may not be.
 See [Assumptions](other_details#assumptions) for more information.
 
-For each unit of the building, an HPXML and OSM model is constructed.
-These OSM models are merged into a single OSM model, as shown below.
+A single HPXML file is constructed with one building element for each unit of the building.
+This HPXML file is translated into a single OSM model, as shown below.
 
 ![multifamily](../../doc_files/multifamily-2.jpg)
 
@@ -176,4 +183,5 @@ An example "Low-Rise Multifamily" building feature snippet is shown below.
       "number_of_residential_units": 8,
       "template": "Residential IECC 2015 - Customizable Template Sep 2020"
     }
+  }
   ```

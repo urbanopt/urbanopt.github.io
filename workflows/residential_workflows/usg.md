@@ -127,7 +127,8 @@ After completing the USG workflow, configure your URBANopt project to use the ge
 
 #### Configure GeoJSON 
 
-Add the following keys to your GeoJSON file under the `"project"` section, replacing "uo_buildstock_mapping_csv_path" with the path to the BUILDSTOCK generated  
+Add the following keys to your GeoJSON file under the `"project"` section, replacing the `"uo_buildstock_mapping_csv_path"` value with the path to the mapping CSV generated in Step 2 (e.g., `resources/uo_buildstock_mapping.csv`).
+Keys in the `"project"` section apply to every feature that doesn't set its own; to characterize only some features, add the keys to those features' properties instead.
 
 ```json 
 { 
