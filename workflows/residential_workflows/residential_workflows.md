@@ -13,7 +13,7 @@ Low-rise residential building energy models in URBANopt<sup>&trade;</sup> are cr
 For every residential building feature found in the GeoJSON file, either:
 
 1. an [HPXML](https://hpxml.nlr.gov) file is built to represent living unit(s) of the building, or
-1. a pre-built HPXML file is used to represent living unit(s) of the building.
+1. a [pre-built HPXML file](building_inputs.md#pre-built-hpxml-files) is used to represent living unit(s) of the building.
 
 For example, in the case of a single-family detached building one HPXML file is built to represent the single dwelling unit.
 In the case of a multifamily building one HPXML file is built containing multiple dwelling units.
