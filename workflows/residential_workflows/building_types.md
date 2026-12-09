@@ -17,7 +17,8 @@ Currently, the following residential building types are supported:
 - [Low-Rise Multifamily](#low-rise-multifamily)[^1]
 
 Only the [Baseline Scenario](../../resources/scenarios/baseline.md) and [High Efficiency Scenario](../../resources/scenarios/highefficiency.md) are supported at this time; any additional mappers will need to be updated manually.
-The High Efficiency Scenario's residential upgrades are being updated for the option-based arguments of the current OpenStudio-HPXML version.
+The High Efficiency Scenario upgrades the walls and appliances and reduces appliance, lighting, plug load and hot water usage for residential buildings described by the GeoJSON file, with or without a template.
+It doesn't change buildings that use ResStock samples or an HPXML directory: they run as in the Baseline Scenario.
 
 Note that the modeling capabilities for these building types are currently in Beta mode.
 This means that testing and development is still in progress, and user feedback is welcome.
